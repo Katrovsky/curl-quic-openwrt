@@ -43,6 +43,8 @@ class JekyllFeedTest(unittest.TestCase):
             command = [sys.executable, "scripts/generate-feed-site.py"]
             subprocess.run(command, cwd=ROOT, env=env, check=True)
             self.assertFalse((output / ".nojekyll").exists())
+            self.assertEqual((output / "install.sh").read_bytes(), (ROOT / "install.sh").read_bytes())
+            self.assertIn("install.sh", (output / "index.md").read_text())
             self.assertFalse((output / "index.html").exists())
             self.assertIn("theme: jekyll-theme-midnight", (output / "_config.yml").read_text())
             leaf = (output / "25.12.0/x86/64/index.md").read_text()

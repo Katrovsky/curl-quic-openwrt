@@ -120,6 +120,7 @@ manifest_file.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n")
 (site / ".nojekyll").unlink(missing_ok=True)
 shutil.copytree("site/assets", site / "assets", dirs_exist_ok=True)
 shutil.copytree("site/_includes", site / "_includes", dirs_exist_ok=True)
+shutil.copyfile("install.sh", site / "install.sh")
 origin = urlsplit(base)
 config = Path("site/_config.yml").read_text(encoding="utf-8")
 config += f"\nurl: {json.dumps(origin.scheme + '://' + origin.netloc)}\n"
@@ -185,6 +186,8 @@ for series, data in sorted(manifest["series"].items(), reverse=True):
 cards.sort(key=lambda item: version_key(item[0]), reverse=True)
 page("", "curl-quic OpenWrt Feed",
      "Signed curl-quic packages with HTTP/3 support.\n\n"
+     f"## Quick install\n\nDownload and review the [installer]({base}/install.sh), then run as root.\n\n"
+     f"```sh\nwget -O /tmp/curl-quic-install.sh {base}/install.sh\nsh /tmp/curl-quic-install.sh\n```\n\n"
      "OpenWrt 24.10 uses opkg and IPK packages. OpenWrt 25.12 uses apk and APK packages.\n\n"
      "## Available OpenWrt versions\n\n" + "\n".join(c for _, c in cards), "")
 

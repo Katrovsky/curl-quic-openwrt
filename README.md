@@ -6,6 +6,21 @@ package depends on musl and the system CA bundle.
 
 ## Install
 
+For OpenWrt 24.10 and 25.12, download and review the installer, then run it
+as root.
+
+~~~sh
+wget -O /tmp/curl-quic-install.sh https://katrovsky.github.io/curl-quic-openwrt/install.sh
+sh /tmp/curl-quic-install.sh
+~~~
+
+The installer detects the release and package architecture, checks that the
+catalog has a feed for the target, imports the public signing key, adds the
+feed without duplicating its entry, and installs curl-quic. Use
+`sh /tmp/curl-quic-install.sh --dry-run` to preview the selected feed without
+network access or changes. Existing APK keys are never overwritten if they
+differ from the published key. Keep the official OpenWrt feeds enabled.
+
 Open the [feed site](https://katrovsky.github.io/curl-quic-openwrt/), select your exact
 OpenWrt version and platform, then follow the installation commands. The site
 lists the package architecture reported by `apk --print-arch` on OpenWrt 25.12.

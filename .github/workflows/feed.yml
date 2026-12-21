@@ -12,6 +12,7 @@ on:
       - 'scripts/plan-full-feed.py'
       - 'scripts/generate-feed-site.py'
       - 'site/**'
+      - 'install.sh'
       - '.github/workflows/build-version.yml'
       - '.github/workflows/feed.yml'
   schedule:
@@ -171,6 +172,7 @@ jobs:
       - name: Validate rendered site and package files
         run: |
           test -s pages/index.html
+          cmp install.sh pages/install.sh
           test -s pages/assets/css/style.css
           python3 - <<'PY'
           from pathlib import Path
