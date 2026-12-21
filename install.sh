@@ -44,8 +44,8 @@ case "$target" in *[!a-z0-9_./-]*|*..*|/*|*/|*/*/*) die "Invalid OpenWrt target"
 
 if [ "$format" = apk ]; then
     command -v apk >/dev/null 2>&1 || die "apk is required"
-    actual_arch=$(apk --print-arch)
-    [ "$actual_arch" = "$arch" ] || die "apk architecture differs from OpenWrt: $actual_arch"
+    # OpenWrt package feeds use DISTRIB_ARCH, which can be more specific
+    # than the generic architecture reported by apk --print-arch.
     feed="$base/feeds/$series/$arch/packages.adb"
     key_name=curl-quic.pem
     config=/etc/apk/repositories.d/customfeeds.list

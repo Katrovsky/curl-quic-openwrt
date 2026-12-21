@@ -37,7 +37,7 @@ class InstallerTest(unittest.TestCase):
                 stubs = {
                     "id": "echo 0",
                     "wget": 'case "$4" in */keys/*) echo key > "$3";; *) echo index > "$3";; esac',
-                    "apk": f'if [ "$1" = --print-arch ]; then echo {arch}; else echo "apk $*" >> "$TEST_LOG"; fi',
+                    "apk": f'if [ "$1" = --print-arch ]; then echo aarch64; else echo "apk $*" >> "$TEST_LOG"; fi',
                     "opkg": 'echo "opkg $*" >> "$TEST_LOG"',
                     "opkg-key": 'echo "opkg-key $*" >> "$TEST_LOG"',
                 }
