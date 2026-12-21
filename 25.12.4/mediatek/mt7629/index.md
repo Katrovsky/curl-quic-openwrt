@@ -1,0 +1,38 @@
+---
+layout: default
+title: "OpenWrt 25.12.4 mediatek/mt7629"
+---
+
+# OpenWrt 25.12.4 mediatek/mt7629
+
+Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [25.12.4](https://Katrovsky.github.io/curl-quic-openwrt/25.12.4/) / [mediatek](https://Katrovsky.github.io/curl-quic-openwrt/25.12.4/mediatek/)
+
+- OpenWrt version: `25.12.4`
+- Target: `mediatek`
+- Subtarget: `mt7629`
+- Package architecture: `arm_cortex-a7`
+- Package format: `apk`
+
+## Upstream OpenWrt target
+
+[Official downloads](https://downloads.openwrt.org/releases/25.12.4/targets/mediatek/mt7629/)
+
+## Configure and install
+
+```sh
+mkdir -p /etc/apk/keys /etc/apk/repositories.d
+wget -O /etc/apk/keys/curl-quic.pem https://Katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pem
+feed="https://Katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7/packages.adb"
+grep -qxF "$feed" /etc/apk/repositories.d/customfeeds.list 2>/dev/null ||
+  printf '%s\n' "$feed" >> /etc/apk/repositories.d/customfeeds.list
+apk update
+apk add curl-quic
+```
+
+## Feed files
+
+- [curl-quic-8.24.0-r1.apk](https://Katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7/curl-quic-8.24.0-r1.apk)
+- [packages.adb](https://Katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7/packages.adb)
+
+Architecture feed: [arm_cortex-a7](https://Katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7/)
+

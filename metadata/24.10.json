@@ -1,0 +1,3918 @@
+{
+  "builds": [
+    {
+      "target": "mediatek",
+      "subtarget": "filogic",
+      "arch": "aarch64_cortex-a53",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "bcm27xx",
+      "subtarget": "bcm2711",
+      "arch": "aarch64_cortex-a72",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "bcm27xx",
+      "subtarget": "bcm2712",
+      "arch": "aarch64_cortex-a76",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "armsr",
+      "subtarget": "armv8",
+      "arch": "aarch64_generic",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "bcm27xx",
+      "subtarget": "bcm2708",
+      "arch": "arm_arm1176jzf-s_vfp",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "at91",
+      "subtarget": "sam9x",
+      "arch": "arm_arm926ej-s",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "armsr",
+      "subtarget": "armv7",
+      "arch": "arm_cortex-a15_neon-vfpv4",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "at91",
+      "subtarget": "sama5",
+      "arch": "arm_cortex-a5_vfpv4",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "mediatek",
+      "subtarget": "mt7629",
+      "arch": "arm_cortex-a7",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "mediatek",
+      "subtarget": "mt7623",
+      "arch": "arm_cortex-a7_neon-vfpv4",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "at91",
+      "subtarget": "sama7",
+      "arch": "arm_cortex-a7_vfpv4",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "omap",
+      "subtarget": "generic",
+      "arch": "arm_cortex-a8_vfpv3",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "bcm53xx",
+      "subtarget": "generic",
+      "arch": "arm_cortex-a9",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "imx",
+      "subtarget": "cortexa9",
+      "arch": "arm_cortex-a9_neon",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "mvebu",
+      "subtarget": "cortexa9",
+      "arch": "arm_cortex-a9_vfpv3-d16",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "gemini",
+      "subtarget": "generic",
+      "arch": "arm_fa526",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "kirkwood",
+      "subtarget": "generic",
+      "arch": "arm_xscale",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "ixp4xx",
+      "subtarget": "generic",
+      "arch": "armeb_xscale",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "x86",
+      "subtarget": "geode",
+      "arch": "i386_pentium-mmx",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "x86",
+      "subtarget": "generic",
+      "arch": "i386_pentium4",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "loongarch64",
+      "subtarget": "generic",
+      "arch": "loongarch64_generic",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "octeon",
+      "subtarget": "generic",
+      "arch": "mips64_octeonplus",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "ath79",
+      "subtarget": "generic",
+      "arch": "mips_24kc",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "realtek",
+      "subtarget": "rtl838x",
+      "arch": "mips_4kec",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "bmips",
+      "subtarget": "bcm6318",
+      "arch": "mips_mips32",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "ramips",
+      "subtarget": "mt7620",
+      "arch": "mipsel_24kc",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "pistachio",
+      "subtarget": "generic",
+      "arch": "mipsel_24kc_24kf",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "bcm47xx",
+      "subtarget": "mips74k",
+      "arch": "mipsel_74kc",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "bcm47xx",
+      "subtarget": "generic",
+      "arch": "mipsel_mips32",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "qoriq",
+      "subtarget": "generic",
+      "arch": "powerpc64_e5500",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "apm821xx",
+      "subtarget": "nand",
+      "arch": "powerpc_464fp",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "mpc85xx",
+      "subtarget": "p1010",
+      "arch": "powerpc_8548",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "d1",
+      "subtarget": "generic",
+      "arch": "riscv64_riscv64",
+      "sdk": "24.10.0"
+    },
+    {
+      "target": "x86",
+      "subtarget": "64",
+      "arch": "x86_64",
+      "sdk": "24.10.0"
+    }
+  ],
+  "platforms": {
+    "24.10.0": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.1": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.2": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.3": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.4": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.5": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.6": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.7": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ],
+    "24.10.8": [
+      {
+        "target": "apm821xx",
+        "subtarget": "nand",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "apm821xx",
+        "subtarget": "sata",
+        "arch": "powerpc_464fp"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "armsr",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sam9x",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama5",
+        "arch": "arm_cortex-a5_vfpv4"
+      },
+      {
+        "target": "at91",
+        "subtarget": "sama7",
+        "arch": "arm_cortex-a7_vfpv4"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "generic",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "mikrotik",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "nand",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "ath79",
+        "subtarget": "tiny",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2708",
+        "arch": "arm_arm1176jzf-s_vfp"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2709",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2710",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2711",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "bcm27xx",
+        "subtarget": "bcm2712",
+        "arch": "aarch64_cortex-a76"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "generic",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "legacy",
+        "arch": "mipsel_mips32"
+      },
+      {
+        "target": "bcm47xx",
+        "subtarget": "mips74k",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "bcm4908",
+        "subtarget": "generic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "bcm53xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6318",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm63268",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6328",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6358",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6362",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "bmips",
+        "subtarget": "bcm6368",
+        "arch": "mips_mips32"
+      },
+      {
+        "target": "d1",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "gemini",
+        "subtarget": "generic",
+        "arch": "arm_fa526"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "imx",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_neon"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq40xx",
+        "subtarget": "mikrotik",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "chromium",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ipq806x",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a15_neon-vfpv4"
+      },
+      {
+        "target": "ixp4xx",
+        "subtarget": "generic",
+        "arch": "armeb_xscale"
+      },
+      {
+        "target": "kirkwood",
+        "subtarget": "generic",
+        "arch": "arm_xscale"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xrx200_legacy",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "lantiq",
+        "subtarget": "xway",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "layerscape",
+        "subtarget": "armv8_64b",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "loongarch64",
+        "subtarget": "generic",
+        "arch": "loongarch64_generic"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "filogic",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7622",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7623",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "mediatek",
+        "subtarget": "mt7629",
+        "arch": "arm_cortex-a7"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1010",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p1020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mpc85xx",
+        "subtarget": "p2020",
+        "arch": "powerpc_8548"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa72",
+        "arch": "aarch64_cortex-a72"
+      },
+      {
+        "target": "mvebu",
+        "subtarget": "cortexa9",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "mxs",
+        "subtarget": "generic",
+        "arch": "arm_arm926ej-s"
+      },
+      {
+        "target": "octeon",
+        "subtarget": "generic",
+        "arch": "mips64_octeonplus"
+      },
+      {
+        "target": "omap",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "pistachio",
+        "subtarget": "generic",
+        "arch": "mipsel_24kc_24kf"
+      },
+      {
+        "target": "qoriq",
+        "subtarget": "generic",
+        "arch": "powerpc64_e5500"
+      },
+      {
+        "target": "qualcommax",
+        "subtarget": "ipq807x",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7620",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt7621",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "mt76x8",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt305x",
+        "arch": "mipsel_24kc"
+      },
+      {
+        "target": "ramips",
+        "subtarget": "rt3883",
+        "arch": "mipsel_74kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl838x",
+        "arch": "mips_4kec"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl839x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "realtek",
+        "subtarget": "rtl930x",
+        "arch": "mips_24kc"
+      },
+      {
+        "target": "rockchip",
+        "subtarget": "armv8",
+        "arch": "aarch64_generic"
+      },
+      {
+        "target": "sifiveu",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "starfive",
+        "subtarget": "generic",
+        "arch": "riscv64_riscv64"
+      },
+      {
+        "target": "stm32",
+        "subtarget": "stm32mp1",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa53",
+        "arch": "aarch64_cortex-a53"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa7",
+        "arch": "arm_cortex-a7_neon-vfpv4"
+      },
+      {
+        "target": "sunxi",
+        "subtarget": "cortexa8",
+        "arch": "arm_cortex-a8_vfpv3"
+      },
+      {
+        "target": "tegra",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_vfpv3-d16"
+      },
+      {
+        "target": "x86",
+        "subtarget": "64",
+        "arch": "x86_64"
+      },
+      {
+        "target": "x86",
+        "subtarget": "generic",
+        "arch": "i386_pentium4"
+      },
+      {
+        "target": "x86",
+        "subtarget": "geode",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "x86",
+        "subtarget": "legacy",
+        "arch": "i386_pentium-mmx"
+      },
+      {
+        "target": "zynq",
+        "subtarget": "generic",
+        "arch": "arm_cortex-a9_neon"
+      }
+    ]
+  }
+}

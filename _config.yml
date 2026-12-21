@@ -1,0 +1,9 @@
+title: curl-quic OpenWrt Feed
+description: Signed curl-quic package feeds for OpenWrt 24.10 and newer
+theme: jekyll-theme-midnight
+show_downloads: false
+markdown: kramdown
+
+url: "https://Katrovsky.github.io"
+baseurl: "/curl-quic-openwrt"
+repository: "Katrovsky/curl-quic-openwrt"
