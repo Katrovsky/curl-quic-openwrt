@@ -7,6 +7,15 @@ title: "curl-quic OpenWrt Feed"
 
 Signed curl-quic packages with HTTP/3 support.
 
+## Quick install
+
+Download and review the [installer](https://katrovsky.github.io/curl-quic-openwrt/install.sh), then run as root.
+
+```sh
+wget -O /tmp/curl-quic-install.sh https://katrovsky.github.io/curl-quic-openwrt/install.sh
+sh /tmp/curl-quic-install.sh
+```
+
 OpenWrt 24.10 uses opkg and IPK packages. OpenWrt 25.12 uses apk and APK packages.
 
 ## Available OpenWrt versions
