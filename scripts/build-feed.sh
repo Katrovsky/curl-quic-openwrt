@@ -71,6 +71,28 @@ if [[ "$FORMAT" == apk ]]; then
   "$SDK_DIR/staging_dir/host/bin/apk" mkndx --root "$SDK_DIR" --keys-dir "$SDK_DIR" \
     --allow-untrusted --sign "$SDK_DIR/private-key.pem" --output packages.adb ./*.apk
   test -s packages.adb
+  if [[ "${VERSIONED_FEED:-0}" == 1 ]]; then
+    series="${OPENWRT_VER%.*}"
+    site_url="${FEED_SITE_URL:-https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}}"
+    mkdir -p versioned-index
+    # Version/target indexes refer to the shared package URL.
+    spec="${site_url%/}/feeds/${series}/${ARCH}/"'${name}-${version}.apk'
+    "$SDK_DIR/staging_dir/host/bin/apk" mkndx --root "$SDK_DIR" --keys-dir "$SDK_DIR" \
+      --allow-untrusted --sign "$SDK_DIR/private-key.pem" --pkgname-spec "$spec" \
+      --output versioned-index/packages.adb ./*.apk
+    test -s versioned-index/packages.adb
+    # Ask apk itself where it would download the package from this index.
+    printf '%s\n' "file://$PWD/versioned-index/packages.adb" > "$SDK_DIR/versioned-repositories.list"
+    mkdir -p "$SDK_DIR/url-check"
+    resolved="$("$SDK_DIR/staging_dir/host/bin/apk" --root "$SDK_DIR" --arch "$ARCH" \
+      --repositories-file "$SDK_DIR/versioned-repositories.list" --allow-untrusted \
+      fetch --simulate --output "$SDK_DIR/url-check" --url curl-quic)"
+    expected="${site_url%/}/feeds/${series}/${ARCH}/$(basename "${packages[0]}")"
+    if [[ "$resolved" != "$expected" ]]; then
+      echo "Unexpected APK download URL: $resolved (expected $expected)" >&2
+      exit 1
+    fi
+  fi
 else
   USIGN="$SDK_DIR/staging_dir/host/bin/usign"
   if [[ "${TEST_KEYS:-0}" == 1 ]]; then
@@ -91,6 +113,19 @@ else
   "$USIGN" -S -m Packages -s "$FEED_KEY"
   "$USIGN" -V -p curl-quic.pub -m Packages -x Packages.sig
   grep -qx 'Package: curl-quic' Packages
+  if [[ "${VERSIONED_FEED:-0}" == 1 ]]; then
+    series="${OPENWRT_VER%.*}"
+    mkdir -p versioned-index
+    test "$(grep -c '^Filename: ' Packages)" -eq 1
+    # opkg resolves Filename relative to the repository URL.
+    sed "s|^Filename: |Filename: ../../../feeds/${series}/${ARCH}/|" Packages > versioned-index/Packages
+    if (( (64 + $(stat -c%s versioned-index/Packages)) % 128 == 110 || (64 + $(stat -c%s versioned-index/Packages)) % 128 == 111 )); then
+      printf '\n\n' >> versioned-index/Packages
+    fi
+    gzip -9nc versioned-index/Packages > versioned-index/Packages.gz
+    "$USIGN" -S -m versioned-index/Packages -s "$FEED_KEY"
+    "$USIGN" -V -p curl-quic.pub -m versioned-index/Packages -x versioned-index/Packages.sig
+  fi
   rm Packages.manifest
 fi
 echo "Signed feed created in $FEED_DIR"

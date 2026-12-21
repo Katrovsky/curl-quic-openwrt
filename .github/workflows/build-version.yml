@@ -61,6 +61,7 @@ jobs:
       TARGET: ${{ matrix.target }}
       SUBTARGET: ${{ matrix.subtarget }}
       ARCH: ${{ matrix.arch }}
+      VERSIONED_FEED: "1"
     steps:
       - uses: actions/checkout@v7
       - name: Restore shared source archives

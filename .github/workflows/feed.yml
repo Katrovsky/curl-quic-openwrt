@@ -137,9 +137,9 @@ jobs:
           INCOMING_DIR: incoming
           BUILT_SERIES: ${{ needs.plan.outputs.series }}
           BUILD_FINGERPRINT: ${{ needs.plan.outputs.fingerprint }}
-          SITE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           REPOSITORY_URL: https://github.com/${{ github.repository }}
         run: |
+          export SITE_BASE_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
           python3 scripts/generate-feed-site.py
           if [[ -f site-output/keys/curl-quic.pem ]]; then
             status=$(curl -sS -o "$RUNNER_TEMP/current-apk.pem" -w '%{http_code}' "$SITE_BASE_URL/curl-quic.pem")

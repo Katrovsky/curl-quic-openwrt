@@ -29,6 +29,10 @@ class JekyllFeedTest(unittest.TestCase):
                 files = ["Packages", "Packages.gz", "Packages.sig", "curl-quic.pub"] if fmt == "ipk" else ["packages.adb", "curl-quic.pem"]
                 for name in files + [f"curl-quic-test.{fmt}"]:
                     (feed / name).write_bytes(name.encode())
+                versioned = feed / "versioned-index"
+                versioned.mkdir()
+                for name in (["Packages", "Packages.gz", "Packages.sig"] if fmt == "ipk" else ["packages.adb"]):
+                    (versioned / name).write_bytes(("versioned-" + name).encode())
             output.mkdir()
             (output / "index.html").write_text("old")
             (output / ".nojekyll").touch()
@@ -44,7 +48,11 @@ class JekyllFeedTest(unittest.TestCase):
             leaf = (output / "25.12.0/x86/64/index.md").read_text()
             self.assertIn("layout: default", leaf)
             self.assertIn("/etc/apk/repositories.d/customfeeds.list", leaf)
-            self.assertIn("/feeds/25.12/x86_64/packages.adb", leaf)
+            self.assertIn('echo "https://example.org/curl-quic/25.12.0/x86/64/packages.adb"', leaf)
+            self.assertNotIn("grep -qxF", leaf)
+            self.assertIn("[curl-quic-test.apk](https://example.org/curl-quic/feeds/25.12/x86_64/curl-quic-test.apk)", leaf)
+            self.assertEqual((output / "25.12.0/x86/64/packages.adb").read_bytes(), b"versioned-packages.adb")
+            self.assertTrue((output / "24.10.0/x86/64/Packages.sig").exists())
             self.assertTrue((output / "24.10.0/x86/index.md").exists())
             self.assertTrue((output / "25.12.0/targets/x86/64/index.md").exists())
             env["BUILT_SERIES"] = "[]"

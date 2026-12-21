@@ -25,14 +25,28 @@ jobs:
         with:
           ref: gh-pages
           path: site-output
+      - name: Prepare preview indexes for older publications
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+          for directory in Path("site-output/feeds").glob("*/*"):
+              names = ("Packages", "Packages.gz", "Packages.sig") if directory.parent.name == "24.10" else ("packages.adb",)
+              target = directory / "versioned-index"
+              if not target.exists():
+                  target.mkdir()
+                  for name in names:
+                      shutil.copyfile(directory / name, target / name)
+          PY
       - name: Generate Jekyll pages from published feeds
         env:
           SITE_DIR: site-output
           BUILT_SERIES: '[]'
           BUILD_FINGERPRINT: preview
-          SITE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           REPOSITORY_URL: https://github.com/${{ github.repository }}
-        run: python3 scripts/generate-feed-site.py
+        run: |
+          export SITE_BASE_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
+          python3 scripts/generate-feed-site.py
       - uses: actions/jekyll-build-pages@v1
         with:
           source: ./site-output

@@ -47,23 +47,31 @@ def page(path, title, body, crumbs):
     (directory / "index.md").write_text(content + body + "\n", encoding="utf-8")
 
 
-def install_commands(series, arch, fmt):
-    feed = f"{base}/feeds/{series}/{arch}"
+def install_commands(feed, fmt):
     if fmt == "apk":
-        return f"""mkdir -p /etc/apk/keys /etc/apk/repositories.d
-wget -O /etc/apk/keys/curl-quic.pem {base}/keys/curl-quic.pem
-feed="{feed}/packages.adb"
-grep -qxF "$feed" /etc/apk/repositories.d/customfeeds.list 2>/dev/null ||
-  printf '%s\\n' "$feed" >> /etc/apk/repositories.d/customfeeds.list
-apk update
-apk add curl-quic"""
-    return f"""wget -O /tmp/curl-quic.pub {base}/keys/curl-quic.pub
+        return f"""mkdir -p /etc/apk/keys
+wget -O /etc/apk/keys/curl-quic.pem "{base}/keys/curl-quic.pem"
+echo "{feed}/packages.adb" >> /etc/apk/repositories.d/customfeeds.list""", "apk update\napk add curl-quic"
+    return f"""wget -O /tmp/curl-quic.pub "{base}/keys/curl-quic.pub"
 opkg-key add /tmp/curl-quic.pub
-feed="src/gz curl_quic {feed}"
-grep -qxF "$feed" /etc/opkg/customfeeds.conf 2>/dev/null ||
-  printf '%s\\n' "$feed" >> /etc/opkg/customfeeds.conf
-opkg update
-opkg install curl-quic"""
+echo "src/gz curl_quic {feed}" >> /etc/opkg/customfeeds.conf""", "opkg update\nopkg install curl-quic"
+
+
+def command_section(feed, fmt):
+    configure, install = install_commands(feed, fmt)
+    return f"## Configure Feed\n\n```sh\n{configure}\n```\n\n## Install Packages\n\n```sh\n{install}\n```\n"
+
+
+def versioned_indexes(series, arch, path, fmt):
+    source = site / "feeds" / series / arch / "versioned-index"
+    destination = site / path
+    destination.mkdir(parents=True, exist_ok=True)
+    names = ("Packages", "Packages.gz", "Packages.sig") if fmt == "ipk" else ("packages.adb",)
+    for name in names:
+        if not (source / name).is_file() or not (source / name).stat().st_size:
+            raise SystemExit(f"Missing versioned index: {source / name}")
+        shutil.copyfile(source / name, destination / name)
+    return names
 
 
 for series in series_to_build:
@@ -126,10 +134,10 @@ for series, data in sorted(manifest["series"].items(), reverse=True):
     metadata = json.loads((site / "metadata" / f"{series}.json").read_text())
     sdk_by_arch = data["sdk_by_arch"]
     for arch, sdk in sorted(sdk_by_arch.items()):
-        commands = install_commands(series, arch, data["format"])
+        feed = f"{base}/feeds/{series}/{arch}"
         file_links = feed_files(series, arch)
-        body = f"OpenWrt {series} · {data['format'].upper()} · SDK {sdk}\n\n"
-        body += f"## Configure and install\n\n```sh\n{commands}\n```\n\n## Feed files\n\n{file_links}\n"
+        body = f"OpenWrt {series} Â· {data['format'].upper()} Â· SDK {sdk}\n\n"
+        body += command_section(feed, data["format"]) + f"\n## Feed files\n\n{file_links}\n"
         page(f"feeds/{series}/{arch}", f"{series} / {arch}", body, home)
     for version in data["releases"]:
         if not valid_version.fullmatch(version) or not version.startswith(series + "."):
@@ -145,13 +153,19 @@ for series, data in sorted(manifest["series"].items(), reverse=True):
             targets.setdefault(target, []).append(sub)
             if available:
                 path = f"{version}/{target}/{sub}"
-                feed_link = link(f"feeds/{series}/{arch}/", arch)
-                commands = install_commands(series, arch, data["format"])
+                indexes = versioned_indexes(series, arch, path, data["format"])
                 crumbs = home + " / " + link(version + "/", version) + " / " + link(f"{version}/{target}/", target)
                 body = f"- OpenWrt version: `{version}`\n- Target: `{target}`\n- Subtarget: `{sub}`\n"
                 body += f"- Package architecture: `{arch}`\n- Package format: `{data['format']}`\n"
                 body += f"\n## Upstream OpenWrt target\n\n[Official downloads](https://downloads.openwrt.org/releases/{version}/targets/{target}/{sub}/)\n"
-                body += f"\n## Configure and install\n\n```sh\n{commands}\n```\n\n## Feed files\n\n{feed_files(series, arch)}\n\nArchitecture feed: {feed_link}\n"
+                body += "\n" + command_section(f"{base}/{path}", data["format"])
+                index_links = "\n".join(f"- {link(f'{path}/{name}', name)}" for name in indexes)
+                packages = sorted((site / "feeds" / series / arch).glob(f"*.{data['format']}"))
+                if not packages:
+                    raise SystemExit(f"No packages for {series}/{arch}")
+                package_links = "\n".join(
+                    f"- {link(f'feeds/{series}/{arch}/{package.name}', package.name)}" for package in packages)
+                body += f"\n## Feed files\n\n{package_links}\n{index_links}\n"
                 page(path, f"OpenWrt {version} {target}/{sub}", body, crumbs)
                 page(f"{version}/targets/{target}/{sub}", f"OpenWrt {version} {target}/{sub}",
                      f"Continue to {link(path + '/', 'installation instructions')}.\n", home)

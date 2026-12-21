@@ -22,9 +22,10 @@ version-specific URLs shown on the site.
 
 ## Feed layout
 
-`/feeds/<series>/<architecture>/` contains the package and signed index.
-`/<version>/<target>/<subtarget>/` shows installation instructions and links
-to the corresponding feed. Multiple targets can share a package architecture.
+`/feeds/<series>/<architecture>/` stores the shared package and index.
+`/<version>/<target>/<subtarget>/` contains installation instructions and
+a signed index for that exact platform. The indexes refer to the shared
+package files so that the site does not duplicate large binaries.
 The older `/<version>/targets/<target>/<subtarget>/` pages remain available.
 
 The catalog is generated as Jekyll Markdown using the Midnight theme.
@@ -47,7 +48,7 @@ an available SDK are shown as unavailable.
 
 The **Publish complete OpenWrt feed** workflow discovers stable releases in
 the 24.10 and 25.12 series, builds all available package architectures, signs
-their indexes and generates the site from a shared HTML template. It runs on
+their indexes and generates the site with Jekyll. It runs on
 relevant pushes, weekly and on demand. The `gh-pages` branch retains published
 versions. Unchanged builds are skipped using a fingerprint. The workflow
 checks the site size before publishing.
