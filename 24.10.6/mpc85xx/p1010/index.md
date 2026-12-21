@@ -17,24 +17,26 @@ Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.6](http
 
 [Official downloads](https://downloads.openwrt.org/releases/24.10.6/targets/mpc85xx/p1010/)
 
-## Configure and install
+## Configure Feed
 
 ```sh
-wget -O /tmp/curl-quic.pub https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
+wget -O /tmp/curl-quic.pub "https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub"
 opkg-key add /tmp/curl-quic.pub
-feed="src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_8548"
-grep -qxF "$feed" /etc/opkg/customfeeds.conf 2>/dev/null ||
-  printf '%s\n' "$feed" >> /etc/opkg/customfeeds.conf
+echo "src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/24.10.6/mpc85xx/p1010" >> /etc/opkg/customfeeds.conf
+```
+
+## Install Packages
+
+```sh
 opkg update
 opkg install curl-quic
 ```
 
 ## Feed files
 
-- [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_8548/Packages)
-- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_8548/Packages.gz)
-- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_8548/Packages.sig)
-- [curl-quic_8.24.0-r1_powerpc_8548.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_8548/curl-quic_8.24.0-r1_powerpc_8548.ipk)
+- [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/mpc85xx/p1010/Packages)
+- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/mpc85xx/p1010/Packages.gz)
+- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/mpc85xx/p1010/Packages.sig)
 
-Architecture feed: [powerpc_8548](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_8548/)
+Package files: [powerpc_8548](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_8548/)
 

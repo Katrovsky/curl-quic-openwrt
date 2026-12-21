@@ -17,24 +17,26 @@ Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.3](http
 
 [Official downloads](https://downloads.openwrt.org/releases/24.10.3/targets/bcm27xx/bcm2708/)
 
-## Configure and install
+## Configure Feed
 
 ```sh
-wget -O /tmp/curl-quic.pub https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
+wget -O /tmp/curl-quic.pub "https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub"
 opkg-key add /tmp/curl-quic.pub
-feed="src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp"
-grep -qxF "$feed" /etc/opkg/customfeeds.conf 2>/dev/null ||
-  printf '%s\n' "$feed" >> /etc/opkg/customfeeds.conf
+echo "src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/24.10.3/bcm27xx/bcm2708" >> /etc/opkg/customfeeds.conf
+```
+
+## Install Packages
+
+```sh
 opkg update
 opkg install curl-quic
 ```
 
 ## Feed files
 
-- [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/Packages)
-- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/Packages.gz)
-- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/Packages.sig)
-- [curl-quic_8.24.0-r1_arm_arm1176jzf-s_vfp.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/curl-quic_8.24.0-r1_arm_arm1176jzf-s_vfp.ipk)
+- [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/bcm27xx/bcm2708/Packages)
+- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/bcm27xx/bcm2708/Packages.gz)
+- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/bcm27xx/bcm2708/Packages.sig)
 
-Architecture feed: [arm_arm1176jzf-s_vfp](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/)
+Package files: [arm_arm1176jzf-s_vfp](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/)
 

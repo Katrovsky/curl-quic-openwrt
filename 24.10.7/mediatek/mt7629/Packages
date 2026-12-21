@@ -1,0 +1,16 @@
+Package: curl-quic
+Version: 8.24.0-r1
+Depends: libc, ca-bundle
+Provides: curl
+License: MIT
+Section: net
+URL: https://curl.se/
+Architecture: arm_cortex-a7
+Installed-Size: 4515840
+Filename: ../../../feeds/24.10/arm_cortex-a7/curl-quic_8.24.0-r1_arm_cortex-a7.ipk
+Size: 2218447
+SHA256sum: ed487305e627b033e46c0f5c2787268ae78458082a3f8e4e48eda8ff5fee0180
+Description:  cURL command line tool compiled with full HTTP/3 (QUIC) support
+ using statically linked ngtcp2, nghttp3 and OpenSSL.
+ Does not require the system TLS libraries.
+

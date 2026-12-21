@@ -17,24 +17,26 @@ Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.3](http
 
 [Official downloads](https://downloads.openwrt.org/releases/24.10.3/targets/octeon/generic/)
 
-## Configure and install
+## Configure Feed
 
 ```sh
-wget -O /tmp/curl-quic.pub https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
+wget -O /tmp/curl-quic.pub "https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub"
 opkg-key add /tmp/curl-quic.pub
-feed="src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus"
-grep -qxF "$feed" /etc/opkg/customfeeds.conf 2>/dev/null ||
-  printf '%s\n' "$feed" >> /etc/opkg/customfeeds.conf
+echo "src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/24.10.3/octeon/generic" >> /etc/opkg/customfeeds.conf
+```
+
+## Install Packages
+
+```sh
 opkg update
 opkg install curl-quic
 ```
 
 ## Feed files
 
-- [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/Packages)
-- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/Packages.gz)
-- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/Packages.sig)
-- [curl-quic_8.24.0-r1_mips64_octeonplus.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/curl-quic_8.24.0-r1_mips64_octeonplus.ipk)
+- [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/octeon/generic/Packages)
+- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/octeon/generic/Packages.gz)
+- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/octeon/generic/Packages.sig)
 
-Architecture feed: [mips64_octeonplus](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/)
+Package files: [mips64_octeonplus](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/)
 

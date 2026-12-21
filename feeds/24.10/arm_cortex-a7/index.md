@@ -9,14 +9,17 @@ Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
 OpenWrt 24.10 · IPK · SDK 24.10.0
 
-## Configure and install
+## Configure Feed
 
 ```sh
-wget -O /tmp/curl-quic.pub https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
+wget -O /tmp/curl-quic.pub "https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub"
 opkg-key add /tmp/curl-quic.pub
-feed="src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_cortex-a7"
-grep -qxF "$feed" /etc/opkg/customfeeds.conf 2>/dev/null ||
-  printf '%s\n' "$feed" >> /etc/opkg/customfeeds.conf
+echo "src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_cortex-a7" >> /etc/opkg/customfeeds.conf
+```
+
+## Install Packages
+
+```sh
 opkg update
 opkg install curl-quic
 ```

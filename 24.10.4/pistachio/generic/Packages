@@ -1,0 +1,16 @@
+Package: curl-quic
+Version: 8.24.0-r1
+Depends: libc, ca-bundle
+Provides: curl
+License: MIT
+Section: net
+URL: https://curl.se/
+Architecture: mipsel_24kc_24kf
+Installed-Size: 4311040
+Filename: ../../../feeds/24.10/mipsel_24kc_24kf/curl-quic_8.24.0-r1_mipsel_24kc_24kf.ipk
+Size: 2060071
+SHA256sum: bc54950c29ee204fa9b95cbb15c116353cdb63a894d1c44c5c8dc5b71c9d3d77
+Description:  cURL command line tool compiled with full HTTP/3 (QUIC) support
+ using statically linked ngtcp2, nghttp3 and OpenSSL.
+ Does not require the system TLS libraries.
+

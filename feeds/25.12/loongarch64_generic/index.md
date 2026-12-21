@@ -9,14 +9,17 @@ Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
 OpenWrt 25.12 · APK · SDK 25.12.0
 
-## Configure and install
+## Configure Feed
 
 ```sh
-mkdir -p /etc/apk/keys /etc/apk/repositories.d
-wget -O /etc/apk/keys/curl-quic.pem https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pem
-feed="https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/loongarch64_generic/packages.adb"
-grep -qxF "$feed" /etc/apk/repositories.d/customfeeds.list 2>/dev/null ||
-  printf '%s\n' "$feed" >> /etc/apk/repositories.d/customfeeds.list
+mkdir -p /etc/apk/keys
+wget -O /etc/apk/keys/curl-quic.pem "https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pem"
+echo "https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/loongarch64_generic/packages.adb" >> /etc/apk/repositories.d/customfeeds.list
+```
+
+## Install Packages
+
+```sh
 apk update
 apk add curl-quic
 ```
