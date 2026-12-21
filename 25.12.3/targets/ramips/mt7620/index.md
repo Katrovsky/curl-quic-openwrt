@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.3 ramips/mt7620"
 
 # OpenWrt 25.12.3 ramips/mt7620
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.3/ramips/mt7620/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.3/ramips/mt7620/).
 

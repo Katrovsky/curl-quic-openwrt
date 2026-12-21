@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.2 at91/sam9x"
 
 # OpenWrt 25.12.2 at91/sam9x
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.2/at91/sam9x/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.2/at91/sam9x/).
 

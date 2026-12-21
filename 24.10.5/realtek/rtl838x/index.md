@@ -5,7 +5,7 @@ title: "OpenWrt 24.10.5 realtek/rtl838x"
 
 # OpenWrt 24.10.5 realtek/rtl838x
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.5](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/) / [realtek](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/realtek/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.5](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/) / [realtek](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/realtek/)
 
 - OpenWrt version: `24.10.5`
 - Target: `realtek`
@@ -20,9 +20,9 @@ Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.5](http
 ## Configure and install
 
 ```sh
-wget -O /tmp/curl-quic.pub https://Katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
+wget -O /tmp/curl-quic.pub https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
 opkg-key add /tmp/curl-quic.pub
-feed="src/gz curl_quic https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec"
+feed="src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec"
 grep -qxF "$feed" /etc/opkg/customfeeds.conf 2>/dev/null ||
   printf '%s\n' "$feed" >> /etc/opkg/customfeeds.conf
 opkg update
@@ -31,10 +31,10 @@ opkg install curl-quic
 
 ## Feed files
 
-- [Packages](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages)
-- [Packages.gz](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages.gz)
-- [Packages.sig](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages.sig)
-- [curl-quic_8.24.0-r1_mips_4kec.ipk](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/curl-quic_8.24.0-r1_mips_4kec.ipk)
+- [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages)
+- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages.gz)
+- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages.sig)
+- [curl-quic_8.24.0-r1_mips_4kec.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/curl-quic_8.24.0-r1_mips_4kec.ipk)
 
-Architecture feed: [mips_4kec](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/)
+Architecture feed: [mips_4kec](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/)
 

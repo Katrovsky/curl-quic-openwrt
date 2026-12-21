@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.7 stm32/stm32mp1"
 
 # OpenWrt 25.12.7 stm32/stm32mp1
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.7/stm32/stm32mp1/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.7/stm32/stm32mp1/).
 

@@ -5,11 +5,11 @@ title: "OpenWrt 25.12.0 ath79"
 
 # OpenWrt 25.12.0 ath79
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [25.12.0](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [25.12.0](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/)
 
 ## Subtargets
 
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/generic/)
-- [mikrotik](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/mikrotik/)
-- [nand](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/nand/)
-- [tiny](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/tiny/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/generic/)
+- [mikrotik](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/mikrotik/)
+- [nand](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/nand/)
+- [tiny](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/ath79/tiny/)

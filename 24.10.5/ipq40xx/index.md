@@ -5,10 +5,10 @@ title: "OpenWrt 24.10.5 ipq40xx"
 
 # OpenWrt 24.10.5 ipq40xx
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.5](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.5](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/)
 
 ## Subtargets
 
-- [chromium](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/ipq40xx/chromium/)
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/ipq40xx/generic/)
-- [mikrotik](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/ipq40xx/mikrotik/)
+- [chromium](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/ipq40xx/chromium/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/ipq40xx/generic/)
+- [mikrotik](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/ipq40xx/mikrotik/)

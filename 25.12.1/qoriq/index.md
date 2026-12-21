@@ -5,8 +5,8 @@ title: "OpenWrt 25.12.1 qoriq"
 
 # OpenWrt 25.12.1 qoriq
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [25.12.1](https://Katrovsky.github.io/curl-quic-openwrt/25.12.1/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [25.12.1](https://katrovsky.github.io/curl-quic-openwrt/25.12.1/)
 
 ## Subtargets
 
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/25.12.1/qoriq/generic/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/25.12.1/qoriq/generic/)

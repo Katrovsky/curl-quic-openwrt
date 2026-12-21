@@ -5,8 +5,8 @@ title: "OpenWrt 25.12.7 microchipsw"
 
 # OpenWrt 25.12.7 microchipsw
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [25.12.7](https://Katrovsky.github.io/curl-quic-openwrt/25.12.7/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [25.12.7](https://katrovsky.github.io/curl-quic-openwrt/25.12.7/)
 
 ## Subtargets
 
-- [lan969x](https://Katrovsky.github.io/curl-quic-openwrt/25.12.7/microchipsw/lan969x/)
+- [lan969x](https://katrovsky.github.io/curl-quic-openwrt/25.12.7/microchipsw/lan969x/)

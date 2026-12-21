@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.7 bmips/bcm6368"
 
 # OpenWrt 25.12.7 bmips/bcm6368
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.7/bmips/bcm6368/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.7/bmips/bcm6368/).
 

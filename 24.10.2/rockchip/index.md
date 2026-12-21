@@ -5,8 +5,8 @@ title: "OpenWrt 24.10.2 rockchip"
 
 # OpenWrt 24.10.2 rockchip
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.2](https://Katrovsky.github.io/curl-quic-openwrt/24.10.2/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.2](https://katrovsky.github.io/curl-quic-openwrt/24.10.2/)
 
 ## Subtargets
 
-- [armv8](https://Katrovsky.github.io/curl-quic-openwrt/24.10.2/rockchip/armv8/)
+- [armv8](https://katrovsky.github.io/curl-quic-openwrt/24.10.2/rockchip/armv8/)

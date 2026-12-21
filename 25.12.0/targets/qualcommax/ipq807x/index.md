@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.0 qualcommax/ipq807x"
 
 # OpenWrt 25.12.0 qualcommax/ipq807x
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/qualcommax/ipq807x/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/qualcommax/ipq807x/).
 

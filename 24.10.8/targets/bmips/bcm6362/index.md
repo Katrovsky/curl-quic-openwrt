@@ -5,7 +5,7 @@ title: "OpenWrt 24.10.8 bmips/bcm6362"
 
 # OpenWrt 24.10.8 bmips/bcm6362
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/24.10.8/bmips/bcm6362/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/24.10.8/bmips/bcm6362/).
 

@@ -5,10 +5,10 @@ title: "OpenWrt 24.10.5 sunxi"
 
 # OpenWrt 24.10.5 sunxi
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.5](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.5](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/)
 
 ## Subtargets
 
-- [cortexa53](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/sunxi/cortexa53/)
-- [cortexa7](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/sunxi/cortexa7/)
-- [cortexa8](https://Katrovsky.github.io/curl-quic-openwrt/24.10.5/sunxi/cortexa8/)
+- [cortexa53](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/sunxi/cortexa53/)
+- [cortexa7](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/sunxi/cortexa7/)
+- [cortexa8](https://katrovsky.github.io/curl-quic-openwrt/24.10.5/sunxi/cortexa8/)

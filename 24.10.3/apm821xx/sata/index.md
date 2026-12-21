@@ -5,7 +5,7 @@ title: "OpenWrt 24.10.3 apm821xx/sata"
 
 # OpenWrt 24.10.3 apm821xx/sata
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.3](https://Katrovsky.github.io/curl-quic-openwrt/24.10.3/) / [apm821xx](https://Katrovsky.github.io/curl-quic-openwrt/24.10.3/apm821xx/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.3](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/) / [apm821xx](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/apm821xx/)
 
 - OpenWrt version: `24.10.3`
 - Target: `apm821xx`
@@ -20,9 +20,9 @@ Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.3](http
 ## Configure and install
 
 ```sh
-wget -O /tmp/curl-quic.pub https://Katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
+wget -O /tmp/curl-quic.pub https://katrovsky.github.io/curl-quic-openwrt/keys/curl-quic.pub
 opkg-key add /tmp/curl-quic.pub
-feed="src/gz curl_quic https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp"
+feed="src/gz curl_quic https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp"
 grep -qxF "$feed" /etc/opkg/customfeeds.conf 2>/dev/null ||
   printf '%s\n' "$feed" >> /etc/opkg/customfeeds.conf
 opkg update
@@ -31,10 +31,10 @@ opkg install curl-quic
 
 ## Feed files
 
-- [Packages](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/Packages)
-- [Packages.gz](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/Packages.gz)
-- [Packages.sig](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/Packages.sig)
-- [curl-quic_8.24.0-r1_powerpc_464fp.ipk](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/curl-quic_8.24.0-r1_powerpc_464fp.ipk)
+- [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/Packages)
+- [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/Packages.gz)
+- [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/Packages.sig)
+- [curl-quic_8.24.0-r1_powerpc_464fp.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/curl-quic_8.24.0-r1_powerpc_464fp.ipk)
 
-Architecture feed: [powerpc_464fp](https://Katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/)
+Architecture feed: [powerpc_464fp](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/)
 

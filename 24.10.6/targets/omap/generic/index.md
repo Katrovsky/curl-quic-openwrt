@@ -5,7 +5,7 @@ title: "OpenWrt 24.10.6 omap/generic"
 
 # OpenWrt 24.10.6 omap/generic
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/24.10.6/omap/generic/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/omap/generic/).
 

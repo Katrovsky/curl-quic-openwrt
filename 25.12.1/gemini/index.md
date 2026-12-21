@@ -5,8 +5,8 @@ title: "OpenWrt 25.12.1 gemini"
 
 # OpenWrt 25.12.1 gemini
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [25.12.1](https://Katrovsky.github.io/curl-quic-openwrt/25.12.1/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [25.12.1](https://katrovsky.github.io/curl-quic-openwrt/25.12.1/)
 
 ## Subtargets
 
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/25.12.1/gemini/generic/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/25.12.1/gemini/generic/)

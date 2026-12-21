@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.6 qoriq/generic"
 
 # OpenWrt 25.12.6 qoriq/generic
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.6/qoriq/generic/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.6/qoriq/generic/).
 

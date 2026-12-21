@@ -5,8 +5,8 @@ title: "OpenWrt 25.12.2 zynq"
 
 # OpenWrt 25.12.2 zynq
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [25.12.2](https://Katrovsky.github.io/curl-quic-openwrt/25.12.2/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [25.12.2](https://katrovsky.github.io/curl-quic-openwrt/25.12.2/)
 
 ## Subtargets
 
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/25.12.2/zynq/generic/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/25.12.2/zynq/generic/)

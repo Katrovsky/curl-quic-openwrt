@@ -5,8 +5,8 @@ title: "OpenWrt 24.10.3 pistachio"
 
 # OpenWrt 24.10.3 pistachio
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.3](https://Katrovsky.github.io/curl-quic-openwrt/24.10.3/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.3](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/)
 
 ## Subtargets
 
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/24.10.3/pistachio/generic/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/pistachio/generic/)

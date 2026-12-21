@@ -5,8 +5,8 @@ title: "OpenWrt 24.10.8 stm32"
 
 # OpenWrt 24.10.8 stm32
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.8](https://Katrovsky.github.io/curl-quic-openwrt/24.10.8/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.8](https://katrovsky.github.io/curl-quic-openwrt/24.10.8/)
 
 ## Subtargets
 
-- [stm32mp1](https://Katrovsky.github.io/curl-quic-openwrt/24.10.8/stm32/stm32mp1/)
+- [stm32mp1](https://katrovsky.github.io/curl-quic-openwrt/24.10.8/stm32/stm32mp1/)

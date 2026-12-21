@@ -5,9 +5,9 @@ title: "OpenWrt 24.10.7 ipq806x"
 
 # OpenWrt 24.10.7 ipq806x
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [24.10.7](https://Katrovsky.github.io/curl-quic-openwrt/24.10.7/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [24.10.7](https://katrovsky.github.io/curl-quic-openwrt/24.10.7/)
 
 ## Subtargets
 
-- [chromium](https://Katrovsky.github.io/curl-quic-openwrt/24.10.7/ipq806x/chromium/)
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/24.10.7/ipq806x/generic/)
+- [chromium](https://katrovsky.github.io/curl-quic-openwrt/24.10.7/ipq806x/chromium/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/24.10.7/ipq806x/generic/)

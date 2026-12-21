@@ -5,8 +5,8 @@ title: "OpenWrt 25.12.0 loongarch64"
 
 # OpenWrt 25.12.0 loongarch64
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/) / [25.12.0](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/) / [25.12.0](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/)
 
 ## Subtargets
 
-- [generic](https://Katrovsky.github.io/curl-quic-openwrt/25.12.0/loongarch64/generic/)
+- [generic](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/loongarch64/generic/)

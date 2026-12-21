@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.4 rockchip/armv8"
 
 # OpenWrt 25.12.4 rockchip/armv8
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.4/rockchip/armv8/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.4/rockchip/armv8/).
 

@@ -5,7 +5,7 @@ title: "OpenWrt 25.12.5 gemini/generic"
 
 # OpenWrt 25.12.5 gemini/generic
 
-Index of [Feed](https://Katrovsky.github.io/curl-quic-openwrt/)
+Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-Continue to [installation instructions](https://Katrovsky.github.io/curl-quic-openwrt/25.12.5/gemini/generic/).
+Continue to [installation instructions](https://katrovsky.github.io/curl-quic-openwrt/25.12.5/gemini/generic/).
 
