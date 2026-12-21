@@ -1,0 +1,120 @@
+name: Build one OpenWrt feed series
+
+on:
+  workflow_call:
+    inputs:
+      series:
+        required: true
+        type: string
+      versions:
+        required: true
+        type: string
+      smoke:
+        required: true
+        type: boolean
+    secrets:
+      APK_PRIVATE_KEY:
+        required: false
+      USIGN_PRIVATE_KEY:
+        required: false
+      USIGN_PUBLIC_KEY:
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.discover.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: discover
+        env:
+          SERIES_VERSIONS: ${{ inputs.versions }}
+          SMOKE: ${{ inputs.smoke }}
+        run: python3 scripts/discover-series.py
+      - name: Restore shared source archives
+        id: source-cache
+        uses: actions/cache@v6
+        with:
+          path: source-cache
+          key: curl-sources-v1-${{ hashFiles('package/curl-quic/Makefile', 'scripts/cache-sources.py') }}
+      - name: Verify and prepare shared source archives
+        run: python3 scripts/cache-sources.py source-cache
+      - uses: actions/upload-artifact@v7
+        with:
+          name: platforms-${{ inputs.series }}
+          path: series.json
+          if-no-files-found: error
+
+  build:
+    needs: discover
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.discover.outputs.matrix) }}
+    env:
+      OPENWRT_VER: ${{ matrix.sdk }}
+      TARGET: ${{ matrix.target }}
+      SUBTARGET: ${{ matrix.subtarget }}
+      ARCH: ${{ matrix.arch }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Restore shared source archives
+        uses: actions/cache/restore@v6
+        with:
+          path: source-cache
+          key: curl-sources-v1-${{ hashFiles('package/curl-quic/Makefile', 'scripts/cache-sources.py') }}
+      - name: Verify shared source archives
+        run: |
+          python3 scripts/cache-sources.py source-cache
+          mkdir -p "$RUNNER_TEMP/openwrt-cache/dl"
+          cp source-cache/* "$RUNNER_TEMP/openwrt-cache/dl/"
+          echo "CACHE_DIR=$RUNNER_TEMP/openwrt-cache" >> "$GITHUB_ENV"
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update -qq -o Dir::Etc::sourceparts=- \
+            -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources
+          sudo apt-get install -y --no-install-recommends build-essential cmake pkg-config \
+            gawk flex bison gettext gcc-multilib g++-multilib libelf-dev libncurses-dev \
+            zstd rsync unzip file wget perl python3 curl openssl
+      - name: Prepare signing keys
+        env:
+          SMOKE: ${{ inputs.smoke }}
+          APK_KEY: ${{ !inputs.smoke && secrets.APK_PRIVATE_KEY || '' }}
+          USIGN_KEY: ${{ !inputs.smoke && secrets.USIGN_PRIVATE_KEY || '' }}
+          USIGN_PUBLIC: ${{ !inputs.smoke && secrets.USIGN_PUBLIC_KEY || '' }}
+        run: |
+          umask 077
+          if [[ "$SMOKE" == true ]]; then
+            echo "TEST_KEYS=1" >> "$GITHUB_ENV"
+            if [[ "$OPENWRT_VER" == 25.12.* ]]; then
+              openssl ecparam -name prime256v1 -genkey -noout -out "$RUNNER_TEMP/feed.pem"
+              echo "FEED_KEY=$RUNNER_TEMP/feed.pem" >> "$GITHUB_ENV"
+            fi
+          elif [[ "$OPENWRT_VER" == 25.12.* ]]; then
+            [[ -n "$APK_KEY" ]] || { echo "::error::Missing APK_PRIVATE_KEY"; exit 1; }
+            printf '%s\n' "$APK_KEY" | tr -d '\r' > "$RUNNER_TEMP/feed.pem"
+            openssl ec -in "$RUNNER_TEMP/feed.pem" -check -noout >/dev/null
+            openssl ec -in "$RUNNER_TEMP/feed.pem" -text -noout | grep -q 'ASN1 OID: prime256v1'
+            echo "FEED_KEY=$RUNNER_TEMP/feed.pem" >> "$GITHUB_ENV"
+          else
+            [[ -n "$USIGN_KEY" && -n "$USIGN_PUBLIC" ]] || { echo "::error::Missing USIGN_PRIVATE_KEY or USIGN_PUBLIC_KEY"; exit 1; }
+            printf '%s\n' "$USIGN_KEY" | tr -d '\r' > "$RUNNER_TEMP/feed.sec"
+            printf '%s\n' "$USIGN_PUBLIC" | tr -d '\r' > "$RUNNER_TEMP/feed.pub"
+            echo "FEED_KEY=$RUNNER_TEMP/feed.sec" >> "$GITHUB_ENV"
+            echo "FEED_PUBLIC_KEY=$RUNNER_TEMP/feed.pub" >> "$GITHUB_ENV"
+          fi
+      - name: Build signed feed
+        run: |
+          export OUTPUT_DIR="$GITHUB_WORKSPACE/out"
+          bash scripts/build-feed.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: feed-${{ inputs.series }}-${{ matrix.arch }}
+          path: out/
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,54 @@
+name: Check Jekyll feed site
+
+on:
+  push:
+    branches: ['test/**']
+    paths:
+      - 'site/**'
+      - 'scripts/generate-feed-site.py'
+      - '.github/workflows/jekyll-check.yml'
+  pull_request:
+    paths:
+      - 'site/**'
+      - 'scripts/generate-feed-site.py'
+      - '.github/workflows/jekyll-check.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: site-output
+      - name: Generate Jekyll pages from published feeds
+        env:
+          SITE_DIR: site-output
+          BUILT_SERIES: '[]'
+          BUILD_FINGERPRINT: preview
+          SITE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          REPOSITORY_URL: https://github.com/${{ github.repository }}
+        run: python3 scripts/generate-feed-site.py
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./site-output
+          destination: ./pages
+      - name: Check rendered pages and feed files
+        run: |
+          test -s pages/index.html
+          test -s pages/assets/css/style.css
+          test -s pages/assets/js/copy-code.js
+          python3 - <<'PY'
+          from pathlib import Path
+          import filecmp
+          source, output = Path("site-output"), Path("pages")
+          for path in (source / "feeds").rglob("*"):
+              if path.is_file() and path.name not in ("index.md", "index.html"):
+                  rendered = output / path.relative_to(source)
+                  if not rendered.is_file() or not filecmp.cmp(path, rendered, shallow=False):
+                      raise SystemExit(f"Missing or changed feed file: {rendered}")
+          PY

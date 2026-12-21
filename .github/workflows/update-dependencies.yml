@@ -1,0 +1,71 @@
+name: Update upstream dependencies
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: dependency-updates
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BASE_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+      - name: Check for an existing update
+        id: existing
+        run: |
+          count=$(gh pr list --state open --json headRefName --jq '[.[] | select(.headRefName | startswith("automation/dependencies-"))] | length')
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+      - name: Update pinned versions
+        if: steps.existing.outputs.count == '0'
+        id: update
+        run: |
+          python3 scripts/update-versions.py
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Open and test update
+        if: steps.update.outputs.changed == 'true'
+        run: |
+          branch="automation/dependencies-${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add package/curl-quic/Makefile .github/build-targets.json
+          git commit -m "Update upstream curl and build dependencies"
+          sha=$(git rev-parse HEAD)
+          git push origin "$branch"
+          pr=$(gh pr create --base "$BASE_BRANCH" --head "$branch" \
+            --title "Update upstream curl and build dependencies" \
+            --body "Updates pinned stable upstream versions and SHA-256 digests. The build must pass before merging.")
+          # Token-created PRs do not automatically trigger pull_request workflows.
+          gh workflow run build.yml --ref "$branch"
+          run=""
+          for attempt in $(seq 1 60); do
+            run=$(gh run list --workflow build.yml --branch "$branch" --event workflow_dispatch \
+              --limit 10 --json databaseId,headSha --jq ".[] | select(.headSha == \"$sha\") | .databaseId" | head -n 1)
+            [[ -n "$run" ]] && break
+            sleep 5
+          done
+          [[ -n "$run" ]] || { echo "Build was not started" >&2; exit 1; }
+          gh run watch "$run" --exit-status
+          gh pr merge "$pr" --squash --match-head-commit "$sha"
+          # Pushes made with GITHUB_TOKEN do not trigger the build workflow.
+          gh workflow run build.yml --ref "$BASE_BRANCH"
+          gh workflow run feed.yml --ref "$BASE_BRANCH"

@@ -1,0 +1,198 @@
+name: Publish complete OpenWrt feed
+
+on:
+  push:
+    branches: [main, master, 'test/**']
+    paths:
+      - 'package/curl-quic/**'
+      - 'scripts/build-feed.sh'
+      - 'scripts/cache-sources.py'
+      - 'scripts/discover-feeds.py'
+      - 'scripts/discover-series.py'
+      - 'scripts/plan-full-feed.py'
+      - 'scripts/generate-feed-site.py'
+      - 'site/**'
+      - '.github/workflows/build-version.yml'
+      - '.github/workflows/feed.yml'
+  schedule:
+    - cron: '41 3 * * 2'
+  workflow_dispatch:
+    inputs:
+      smoke:
+        description: 'Test representative architectures on the oldest SDK in each series'
+        type: boolean
+        default: false
+      force:
+        description: 'Rebuild even when the feed is current'
+        type: boolean
+        default: false
+      series:
+        description: 'Optional comma-separated OpenWrt series'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: full-openwrt-feed-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      series: ${{ steps.plan.outputs.series }}
+      count: ${{ steps.plan.outputs.count }}
+      fingerprint: ${{ steps.plan.outputs.fingerprint }}
+      smoke: ${{ steps.plan.outputs.smoke }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read previous publication manifest
+        run: |
+          refs=$(git ls-remote --heads origin gh-pages)
+          if [[ -n "$refs" ]]; then
+            git fetch --depth=1 origin gh-pages
+            if git cat-file -e FETCH_HEAD:feed-manifest.json 2>/dev/null; then
+              git show FETCH_HEAD:feed-manifest.json > previous-manifest.json
+            fi
+          fi
+      - name: Plan releases
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SMOKE: ${{ (github.ref != 'refs/heads/main' && github.ref != 'refs/heads/master') || inputs.smoke == true }}
+          FORCE: ${{ inputs.force == true }}
+          REQUESTED_SERIES: ${{ inputs.series }}
+        run: |
+          python3 scripts/plan-full-feed.py
+          echo "smoke=$SMOKE" >> "$GITHUB_OUTPUT"
+      - name: Check publication secrets
+        if: steps.plan.outputs.count != '0' && steps.plan.outputs.smoke == 'false'
+        env:
+          APK_KEY: ${{ secrets.APK_PRIVATE_KEY }}
+          USIGN_KEY: ${{ secrets.USIGN_PRIVATE_KEY }}
+          USIGN_PUBLIC: ${{ secrets.USIGN_PUBLIC_KEY }}
+        run: |
+          [[ -n "$APK_KEY" && -n "$USIGN_KEY" && -n "$USIGN_PUBLIC" ]] ||
+            { echo "::error::Set APK_PRIVATE_KEY, USIGN_PRIVATE_KEY and USIGN_PUBLIC_KEY"; exit 1; }
+
+  build:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix).include }}
+    uses: ./.github/workflows/build-version.yml
+    with:
+      series: ${{ matrix.series }}
+      versions: ${{ toJSON(matrix.versions) }}
+      smoke: ${{ needs.plan.outputs.smoke == 'true' }}
+    secrets:
+      APK_PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
+      USIGN_PRIVATE_KEY: ${{ secrets.USIGN_PRIVATE_KEY }}
+      USIGN_PUBLIC_KEY: ${{ secrets.USIGN_PUBLIC_KEY }}
+
+  publish:
+    needs: [plan, build]
+    if: >-
+      always() && needs.plan.result == 'success' &&
+      needs.plan.outputs.smoke == 'false' &&
+      (needs.build.result == 'success' || needs.build.result == 'skipped') &&
+      (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master') &&
+      (needs.plan.outputs.count != '0' || github.event_name != 'schedule')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Restore published site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git init -b gh-pages site-output
+          git -C site-output remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          refs=$(git -C site-output ls-remote --heads origin gh-pages)
+          if [[ -n "$refs" ]]; then
+            git -C site-output fetch --depth=1 origin gh-pages
+            git -C site-output checkout -B gh-pages FETCH_HEAD
+          fi
+      - uses: actions/download-artifact@v5
+        if: needs.plan.outputs.count != '0'
+        with:
+          pattern: feed-*
+          path: incoming
+      - uses: actions/download-artifact@v5
+        if: needs.plan.outputs.count != '0'
+        with:
+          pattern: platforms-*
+          path: incoming
+      - name: Generate and validate site
+        env:
+          SITE_DIR: site-output
+          INCOMING_DIR: incoming
+          BUILT_SERIES: ${{ needs.plan.outputs.series }}
+          BUILD_FINGERPRINT: ${{ needs.plan.outputs.fingerprint }}
+          SITE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          REPOSITORY_URL: https://github.com/${{ github.repository }}
+        run: |
+          python3 scripts/generate-feed-site.py
+          if [[ -f site-output/keys/curl-quic.pem ]]; then
+            status=$(curl -sS -o "$RUNNER_TEMP/current-apk.pem" -w '%{http_code}' "$SITE_BASE_URL/curl-quic.pem")
+            case "$status" in
+              200) cmp "$RUNNER_TEMP/current-apk.pem" site-output/keys/curl-quic.pem ;;
+              404) ;;
+              *) echo "::error::Could not verify the current APK public key ($status)"; exit 1 ;;
+            esac
+          fi
+          size=$(du -sb --exclude=.git site-output | cut -f1)
+          echo "Site size: $size bytes"
+          (( size < 1000000000 )) || { echo "::error::Site exceeds GitHub Pages size limit"; exit 1; }
+      - name: Save Jekyll source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git -C site-output config user.name "github-actions[bot]"
+          git -C site-output config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C site-output add -A
+          if ! git -C site-output diff --cached --quiet; then
+            git -C site-output commit -m "Update OpenWrt package feeds"
+            git -C site-output push origin HEAD:gh-pages
+          fi
+      - name: Build Jekyll site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./site-output
+          destination: ./pages
+      - name: Validate rendered site and package files
+        run: |
+          test -s pages/index.html
+          test -s pages/assets/css/style.css
+          python3 - <<'PY'
+          from pathlib import Path
+          import filecmp
+          source, output = Path("site-output"), Path("pages")
+          for path in (source / "feeds").rglob("*"):
+              if path.is_file() and path.name not in ("index.md", "index.html"):
+                  rendered = output / path.relative_to(source)
+                  if not rendered.is_file() or not filecmp.cmp(path, rendered, shallow=False):
+                      raise SystemExit(f"Missing or changed feed file: {rendered}")
+          PY
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: pages
+
+  deploy:
+    needs: publish
+    if: always() && needs.publish.result == 'success'
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
