@@ -121,12 +121,12 @@ jobs:
             git -C site-output fetch --depth=1 origin gh-pages
             git -C site-output checkout -B gh-pages FETCH_HEAD
           fi
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@v7
         if: needs.plan.outputs.count != '0'
         with:
           pattern: feed-*
           path: incoming
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@v7
         if: needs.plan.outputs.count != '0'
         with:
           pattern: platforms-*
@@ -196,3 +196,12 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  release:
+    needs: [plan, deploy]
+    if: >-
+      always() && needs.deploy.result == 'success' &&
+      needs.plan.outputs.count != '0'
+    uses: ./.github/workflows/release.yml
+    permissions:
+      contents: write

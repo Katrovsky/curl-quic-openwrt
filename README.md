@@ -55,9 +55,11 @@ checks the site size before publishing.
 
 On a test branch the workflow builds representative architectures of each
 series using temporary keys. Use the workflow's `force` input
-to rebuild existing feeds. The smaller build workflow also creates GitHub
-Release assets for the two original architectures. New releases use the
-upstream curl version in the title and tags such as `v8.24.0-r1`.
+to rebuild existing feeds. After a successful full feed deployment, the release workflow publishes all
+architectures as individual IPK and APK downloads, together with a complete
+feed ZIP, public signing keys and SHA-256 checksums. The smaller build workflow
+is for testing. New releases use the upstream curl version in the title and
+tags such as `v8.24.0-r1`.
 Package assets retain names such as
 `curl-quic-8.24.0-r1-aarch64_cortex-a53.apk`.
 

@@ -1,0 +1,39 @@
+name: Publish complete GitHub release
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: complete-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: published
+          persist-credentials: false
+      - name: Prepare release files
+        run: python3 scripts/prepare-release.py
+      - name: Publish or update release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n 's/^PKG_VERSION:=//p' package/curl-quic/Makefile | tr -d '\r')
+          revision=$(sed -n 's/^PKG_RELEASE:=//p' package/curl-quic/Makefile | tr -d '\r')
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$revision" =~ ^[0-9]+$ ]]
+          tag="v${version}-r${revision}"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --draft --target "$GITHUB_SHA" \
+              --title "curl-quic $version" --notes-file release-notes.md
+          fi
+          gh release upload "$tag" release-assets/* --clobber
+          gh release edit "$tag" --draft=false --title "curl-quic $version" --notes-file release-notes.md

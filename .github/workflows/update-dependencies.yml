@@ -67,5 +67,4 @@ jobs:
           gh run watch "$run" --exit-status
           gh pr merge "$pr" --squash --match-head-commit "$sha"
           # Pushes made with GITHUB_TOKEN do not trigger the build workflow.
-          gh workflow run build.yml --ref "$BASE_BRANCH"
           gh workflow run feed.yml --ref "$BASE_BRANCH"
