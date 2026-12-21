@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7_neon-vfpv4/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.4/stm32/stm32mp1/packages.adb)
-
-Package files: [arm_cortex-a7_neon-vfpv4](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7_neon-vfpv4/)
 

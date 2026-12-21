@@ -34,9 +34,8 @@ opkg install curl-quic
 
 ## Feed files
 
+- [curl-quic_8.24.0-r1_aarch64_cortex-a53.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a53/curl-quic_8.24.0-r1_aarch64_cortex-a53.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/bcm27xx/bcm2710/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/bcm27xx/bcm2710/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/bcm27xx/bcm2710/Packages.sig)
-
-Package files: [aarch64_cortex-a53](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a53/)
 

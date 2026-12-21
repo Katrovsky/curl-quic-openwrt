@@ -7,7 +7,7 @@ title: "25.12 / arm_arm1176jzf-s_vfp"
 
 Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-OpenWrt 25.12 · APK · SDK 25.12.0
+OpenWrt 25.12 Â· APK Â· SDK 25.12.0
 
 ## Configure Feed
 

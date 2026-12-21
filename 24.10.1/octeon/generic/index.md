@@ -34,9 +34,8 @@ opkg install curl-quic
 
 ## Feed files
 
+- [curl-quic_8.24.0-r1_mips64_octeonplus.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/curl-quic_8.24.0-r1_mips64_octeonplus.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.1/octeon/generic/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.1/octeon/generic/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.1/octeon/generic/Packages.sig)
-
-Package files: [mips64_octeonplus](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips64_octeonplus/)
 

@@ -34,9 +34,8 @@ opkg install curl-quic
 
 ## Feed files
 
+- [curl-quic_8.24.0-r1_powerpc_464fp.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/curl-quic_8.24.0-r1_powerpc_464fp.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/apm821xx/nand/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/apm821xx/nand/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/apm821xx/nand/Packages.sig)
-
-Package files: [powerpc_464fp](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc_464fp/)
 

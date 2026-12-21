@@ -34,9 +34,8 @@ opkg install curl-quic
 
 ## Feed files
 
+- [curl-quic_8.24.0-r1_arm_cortex-a7_neon-vfpv4.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_cortex-a7_neon-vfpv4/curl-quic_8.24.0-r1_arm_cortex-a7_neon-vfpv4.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/stm32/stm32mp1/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/stm32/stm32mp1/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/stm32/stm32mp1/Packages.sig)
-
-Package files: [arm_cortex-a7_neon-vfpv4](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_cortex-a7_neon-vfpv4/)
 

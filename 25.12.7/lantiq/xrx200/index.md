@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/mips_24kc/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.7/lantiq/xrx200/packages.adb)
-
-Package files: [mips_24kc](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/mips_24kc/)
 

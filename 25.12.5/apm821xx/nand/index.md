@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/powerpc_464fp/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.5/apm821xx/nand/packages.adb)
-
-Package files: [powerpc_464fp](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/powerpc_464fp/)
 

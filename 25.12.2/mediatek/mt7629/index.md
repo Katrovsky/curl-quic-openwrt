@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.2/mediatek/mt7629/packages.adb)
-
-Package files: [arm_cortex-a7](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_cortex-a7/)
 

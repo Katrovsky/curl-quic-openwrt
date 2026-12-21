@@ -7,7 +7,7 @@ title: "24.10 / arm_cortex-a9_vfpv3-d16"
 
 Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-OpenWrt 24.10 · IPK · SDK 24.10.0
+OpenWrt 24.10 Â· IPK Â· SDK 24.10.0
 
 ## Configure Feed
 

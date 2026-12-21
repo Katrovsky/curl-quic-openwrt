@@ -34,9 +34,8 @@ opkg install curl-quic
 
 ## Feed files
 
+- [curl-quic_8.24.0-r1_mips_4kec.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/curl-quic_8.24.0-r1_mips_4kec.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/realtek/rtl838x/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/realtek/rtl838x/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/realtek/rtl838x/Packages.sig)
-
-Package files: [mips_4kec](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/)
 

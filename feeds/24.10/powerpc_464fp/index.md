@@ -7,7 +7,7 @@ title: "24.10 / powerpc_464fp"
 
 Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-OpenWrt 24.10 · IPK · SDK 24.10.0
+OpenWrt 24.10 Â· IPK Â· SDK 24.10.0
 
 ## Configure Feed
 

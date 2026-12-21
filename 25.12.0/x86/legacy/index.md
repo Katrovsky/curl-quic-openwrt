@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/i386_pentium-mmx/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.0/x86/legacy/packages.adb)
-
-Package files: [i386_pentium-mmx](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/i386_pentium-mmx/)
 

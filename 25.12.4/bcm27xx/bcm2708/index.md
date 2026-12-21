@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_arm1176jzf-s_vfp/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.4/bcm27xx/bcm2708/packages.adb)
-
-Package files: [arm_arm1176jzf-s_vfp](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_arm1176jzf-s_vfp/)
 

@@ -7,7 +7,7 @@ title: "25.12 / powerpc64_e5500"
 
 Index of [Feed](https://katrovsky.github.io/curl-quic-openwrt/)
 
-OpenWrt 25.12 · APK · SDK 25.12.0
+OpenWrt 25.12 Â· APK Â· SDK 25.12.0
 
 ## Configure Feed
 

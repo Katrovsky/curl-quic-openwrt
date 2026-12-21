@@ -34,9 +34,8 @@ opkg install curl-quic
 
 ## Feed files
 
+- [curl-quic_8.24.0-r1_aarch64_cortex-a72.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a72/curl-quic_8.24.0-r1_aarch64_cortex-a72.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.0/mvebu/cortexa72/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.0/mvebu/cortexa72/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.0/mvebu/cortexa72/Packages.sig)
-
-Package files: [aarch64_cortex-a72](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a72/)
 

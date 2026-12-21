@@ -34,9 +34,8 @@ opkg install curl-quic
 
 ## Feed files
 
+- [curl-quic_8.24.0-r1_powerpc64_e5500.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc64_e5500/curl-quic_8.24.0-r1_powerpc64_e5500.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/qoriq/generic/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/qoriq/generic/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.6/qoriq/generic/Packages.sig)
-
-Package files: [powerpc64_e5500](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/powerpc64_e5500/)
 

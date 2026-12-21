@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/aarch64_cortex-a53/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.5/mediatek/filogic/packages.adb)
-
-Package files: [aarch64_cortex-a53](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/aarch64_cortex-a53/)
 

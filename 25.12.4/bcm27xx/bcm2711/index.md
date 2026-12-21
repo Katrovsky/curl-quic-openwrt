@@ -34,7 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
+- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/aarch64_cortex-a72/curl-quic-8.24.0-r1.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.4/bcm27xx/bcm2711/packages.adb)
-
-Package files: [aarch64_cortex-a72](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/aarch64_cortex-a72/)
 
