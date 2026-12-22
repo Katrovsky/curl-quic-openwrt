@@ -17,7 +17,7 @@ print(entry["packages_commit"])
 print(int(entry["http3"]))
 PY
 )
-${lock[0]:?Unknown SDK selection}
+: "${lock[0]:?Unknown SDK selection}"
 checksum=${lock[0]}
 packages_commit=${lock[1]}
 http3=${lock[2]}
