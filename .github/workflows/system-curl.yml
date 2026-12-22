@@ -1,0 +1,58 @@
+name: Build system curl SDK packages
+
+on:
+  push:
+    branches: [system-curl-build]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [24.10.8, 25.12.7]
+        platform: [x86/64, mediatek/filogic]
+        include:
+          - platform: x86/64
+            label: x86-64
+          - platform: mediatek/filogic
+            label: mediatek-filogic
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install SDK prerequisites
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends \
+            build-essential cmake pkg-config gawk flex bison gettext \
+            libelf-dev libncurses-dev libssl-dev zstd rsync unzip file \
+            python3 curl git ca-certificates binutils
+      - name: Prepare local protocol test servers
+        if: matrix.platform == 'x86/64'
+        run: |
+          sudo apt-get install -y --no-install-recommends python3-venv openssl
+          python3 -m venv "$RUNNER_TEMP/protocol-tests"
+          "$RUNNER_TEMP/protocol-tests/bin/pip" install 'h2==4.2.0' 'aioquic==1.2.0'
+          echo "RUNTIME_PYTHON=$RUNNER_TEMP/protocol-tests/bin/python" >> "$GITHUB_ENV"
+      - name: Build and verify packages
+        env:
+          OUTPUT_DIR: ${{ github.workspace }}/system-curl-artifacts
+          JOBS: 4
+        run: |
+          platform='${{ matrix.platform }}'
+          bash scripts/system-curl/build.sh '${{ matrix.version }}' "${platform%/*}" "${platform#*/}"
+      - name: Test package installation and upgrade
+        if: matrix.platform == 'x86/64'
+        run: |
+          sudo apt-get install -y --no-install-recommends proot
+          bash scripts/system-curl/lifecycle.sh '${{ matrix.version }}' "$GITHUB_WORKSPACE/system-curl-artifacts"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: system-curl-${{ matrix.version }}-${{ matrix.label }}
+          path: system-curl-artifacts/
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,428 @@
+{
+  "24.10.0/apm821xx/nand": {
+    "sha256": "ee89cb1418ad9c81cf9a2c4d0de44b51070ea55faec33a83d3e449499bcb605a",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "powerpc_464fp"
+  },
+  "24.10.0/armsr/armv7": {
+    "sha256": "1adbe025728462fb01f489d3351b1cee440057b2454275a7074522f1e7b5f831",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a15_neon-vfpv4"
+  },
+  "24.10.0/armsr/armv8": {
+    "sha256": "f92e564a44927c515d76b48ee6ab27919c8e82b279d38b722150bc41aa69626f",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "aarch64_generic"
+  },
+  "24.10.0/at91/sam9x": {
+    "sha256": "d76649992eee778cfb00735a2790f8c3443fde91264a60ae04a32345674f62ca",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_arm926ej-s"
+  },
+  "24.10.0/at91/sama5": {
+    "sha256": "76390e42bc3ed9a24b9a5277eafd36bd941f07f0e87ac5b741433ad30bdfab4e",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a5_vfpv4"
+  },
+  "24.10.0/at91/sama7": {
+    "sha256": "5254058cb1a4c6b70e7e075088ae117aa431d7f20aef58e85c932a80a09e3c52",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a7_vfpv4"
+  },
+  "24.10.0/ath79/generic": {
+    "sha256": "3fa8a0b2f2c8b6f2ae69a66b8cccf9e1c37084e6d7b5ffbd3e566c2bfbd899d2",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mips_24kc"
+  },
+  "24.10.0/bcm27xx/bcm2708": {
+    "sha256": "9aa6f96e83e1719ed6e8ecd71089a90ce378c3cd22b0c65388bca232fe5b5136",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_arm1176jzf-s_vfp"
+  },
+  "24.10.0/bcm27xx/bcm2711": {
+    "sha256": "1605323033dc86689e1ecf0b3c4b91aa4782e361d02e232f1006d322100d49a9",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "aarch64_cortex-a72"
+  },
+  "24.10.0/bcm27xx/bcm2712": {
+    "sha256": "e98c8f97a92c719a21382de00b9c9e491e3b59bb74aa3627b2986b9ea4e7ab61",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "aarch64_cortex-a76"
+  },
+  "24.10.0/bcm47xx/generic": {
+    "sha256": "04d4e171887b66c9522110910ee23b9fb193eab5b64fab2e42bd6ed0607aebae",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mipsel_mips32"
+  },
+  "24.10.0/bcm47xx/mips74k": {
+    "sha256": "85c68d19d5e9d19ec19989a66c939bbfa6aedcab37acfe27c0695381c7c5f1dd",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mipsel_74kc"
+  },
+  "24.10.0/bcm53xx/generic": {
+    "sha256": "0ffeeace82862b135cb6ca1ca513882e3ad7a29980a4282a471ba64a884e40d8",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a9"
+  },
+  "24.10.0/bmips/bcm6318": {
+    "sha256": "795fead277d552d256a320a3af5b4d037a30856e5b73f8b06cdc53057fe8b240",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mips_mips32"
+  },
+  "24.10.0/d1/generic": {
+    "sha256": "20beae086abcba724cfd14b308fcfd4bc4f7662c14da26ee83568c387bebf603",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "riscv64_riscv64"
+  },
+  "24.10.0/gemini/generic": {
+    "sha256": "4747877f25705abd24c6d12ee32904bd5bf70bff98f6ff462c65284c4e41d415",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_fa526"
+  },
+  "24.10.0/imx/cortexa9": {
+    "sha256": "004f654ae5a89371e6f115df7944e1814d286d0012267f13b1d246ed7784ed23",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a9_neon"
+  },
+  "24.10.0/ixp4xx/generic": {
+    "sha256": "a035136e00cccc5efabfba4666c80c1d7268706d3062f164dd1bd277e0929efa",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "armeb_xscale"
+  },
+  "24.10.0/kirkwood/generic": {
+    "sha256": "2ebacedb0514c5a92da48a0559526e7ac48db52b9271dd6b6c5a348995767690",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_xscale"
+  },
+  "24.10.0/loongarch64/generic": {
+    "sha256": "90e464e1583e0f170005d8246dc34dd1c4c60161ecd2a287dea7744d4a4315dd",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "loongarch64_generic"
+  },
+  "24.10.0/mediatek/filogic": {
+    "sha256": "d1dbcb4ffc21beae4da92e05aaab91b0ddfca95f12633205d0ed9ba9aecceb3b",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "aarch64_cortex-a53"
+  },
+  "24.10.0/mediatek/mt7623": {
+    "sha256": "b3ca23c3da35473454be9e9021e54062ccc32f6ec08aeb82d086a0cc40a0071d",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a7_neon-vfpv4"
+  },
+  "24.10.0/mediatek/mt7629": {
+    "sha256": "2004ca846df28d972f4ae11a9fd9ee9b5b4ee8127256397306fd30c2aa71c784",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a7"
+  },
+  "24.10.0/mpc85xx/p1010": {
+    "sha256": "f3d7d15fbe2dd30eaa8b3343788ea8cdb3416bf58877698562d5fbe789146412",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "powerpc_8548"
+  },
+  "24.10.0/mvebu/cortexa9": {
+    "sha256": "be4169657f0a62b6a578176720ee05b5d01ee299826b7baff8ef6a5d0c5ef26e",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a9_vfpv3-d16"
+  },
+  "24.10.0/octeon/generic": {
+    "sha256": "889bb764ab5e45ec1ca558b3ac0b1b33f90f9ca8eb68f89f03519bed8cc3fc27",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mips64_octeonplus"
+  },
+  "24.10.0/omap/generic": {
+    "sha256": "46d5dc8e9aebc6d25460ef2462137f91d7e46d05bbf8fce4a5f33ddfd2a1813e",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "arm_cortex-a8_vfpv3"
+  },
+  "24.10.0/pistachio/generic": {
+    "sha256": "1aa66c7fdee3c240f825605dfca1264c0b22a9e370fb9501c0199e14555e191b",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mipsel_24kc_24kf"
+  },
+  "24.10.0/qoriq/generic": {
+    "sha256": "b2f28f9ef943f3df04a566c315de96bd41c2925098db03cb124cc0b1dd5d62bb",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "powerpc64_e5500"
+  },
+  "24.10.0/ramips/mt7620": {
+    "sha256": "047d2ffcfb0650db8d2273bd1990906087d6d4b69fad02f28a05b30b3f7d1c6f",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mipsel_24kc"
+  },
+  "24.10.0/realtek/rtl838x": {
+    "sha256": "aa0047e0c635a12bc91afd8619b0cc5b37b5d477bbaca8a21552a9da67f26afe",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "mips_4kec"
+  },
+  "24.10.0/x86/64": {
+    "sha256": "94f55f15599b57e3b341681d6deffa8e6ce38fc829e0ed14ad5c4f4a4d85a4dc",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "x86_64"
+  },
+  "24.10.0/x86/generic": {
+    "sha256": "74bbf8396260bf558db23f77d4d63d4c7171ab75be22ce3f33a6870dfadc2d8b",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "i386_pentium4"
+  },
+  "24.10.0/x86/geode": {
+    "sha256": "bc83e643e75ad30fbec7bb9ceb20072b21300f55dab42ad601e4cfd8414b2222",
+    "packages_commit": "201fd099b80a2931b7326ce20b0cbb824296c99f",
+    "http3": false,
+    "arch": "i386_pentium-mmx"
+  },
+  "24.10.8/mediatek/filogic": {
+    "sha256": "d9fd074f281823a3023e8f6a73aaac598018c898ec9ac4d1c507b596930d7482",
+    "packages_commit": "23abaa6f3b0fdfd76b570031107e5718476ff0c8",
+    "http3": false,
+    "arch": "aarch64_cortex-a53"
+  },
+  "24.10.8/x86/64": {
+    "sha256": "ac4a0405d2eea821b06f93c14ba13ffa90ad0457648903df7dde02570027ab21",
+    "packages_commit": "23abaa6f3b0fdfd76b570031107e5718476ff0c8",
+    "http3": false,
+    "arch": "x86_64"
+  },
+  "25.12.0/apm821xx/nand": {
+    "sha256": "e1d3110cc890327311ba536239fd962d918715a22aa9d2e524502605e0469b11",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "powerpc_464fp"
+  },
+  "25.12.0/armsr/armv7": {
+    "sha256": "8642c360ab223e8608e55a7d3ec8c50a5c28e329df9174bb6ee12a34a6fafbdd",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a15_neon-vfpv4"
+  },
+  "25.12.0/armsr/armv8": {
+    "sha256": "407f30aae17ca93a65260249f1f5f8ae83efc9393360c9a98e575e65c5b8392e",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "aarch64_generic"
+  },
+  "25.12.0/at91/sam9x": {
+    "sha256": "4bfdfe80b2b7a0bfa323a1d75cf63f6ef13903746256521d23d8231626b012a4",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_arm926ej-s"
+  },
+  "25.12.0/at91/sama5": {
+    "sha256": "4405674377f519df944f913eed0c0339192099f7e980a00f8f64f72ce618bbe8",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a5_vfpv4"
+  },
+  "25.12.0/at91/sama7": {
+    "sha256": "3a0ca5cb1ffb9283a45a339d9edef62188d8aa9053aa50b98650e98011e722cd",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a7_vfpv4"
+  },
+  "25.12.0/ath79/generic": {
+    "sha256": "443f301864e2c703427237096772358f4a93ad090e1a9b2ccb780b6bc52d51d1",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "mips_24kc"
+  },
+  "25.12.0/bcm27xx/bcm2708": {
+    "sha256": "460485d077901c90559ff68f21792e9b6afc72aeeb19423b073dec1922ea3f91",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_arm1176jzf-s_vfp"
+  },
+  "25.12.0/bcm27xx/bcm2711": {
+    "sha256": "5002f2dc0ef9eb02520c76551ff1cde848439cbba762617ecc86fc5c939da9dd",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "aarch64_cortex-a72"
+  },
+  "25.12.0/bcm27xx/bcm2712": {
+    "sha256": "52ec08c1a1716de8163b5d4fe9fae81ce2424eb4239686e4d79a1a978fdabc69",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "aarch64_cortex-a76"
+  },
+  "25.12.0/bcm47xx/generic": {
+    "sha256": "6d3964d4a34687f4f8788443f04c69c79ed91372f010b21e8ea236b3c9cf261c",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "mipsel_mips32"
+  },
+  "25.12.0/bcm47xx/mips74k": {
+    "sha256": "2625303787e9e437849e38d68ea45580cf4fb56102c0d29f0596a56db384ae86",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "mipsel_74kc"
+  },
+  "25.12.0/bcm53xx/generic": {
+    "sha256": "61c5e05b02dc3ad8c9feca853f5ddf1919da09758ac88d1d199cbae27c2fe028",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a9"
+  },
+  "25.12.0/bmips/bcm6318": {
+    "sha256": "306507e67b8cd8a25dc9222307a6d4398091ffe3ea10b25da8f0bdef983324ce",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "mips_mips32"
+  },
+  "25.12.0/d1/generic": {
+    "sha256": "db908adfa1e902195652cfc8fc612a0b9d93d4d959c16e75f7262d47128df12c",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "riscv64_generic"
+  },
+  "25.12.0/gemini/generic": {
+    "sha256": "f22197f8bc923b3102d89a1b19989e1611dbfbcacdbb26e9c381594fec4001fe",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_fa526"
+  },
+  "25.12.0/imx/cortexa9": {
+    "sha256": "fb63080152467ba3bfbf4d9448a7ef887e759d49ff5d6f0122335431568cee5c",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a9_neon"
+  },
+  "25.12.0/ixp4xx/generic": {
+    "sha256": "4f21f1e15c31cb98e16250a48d63182c669183fdfda52d47c2334a5fee63ad37",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "armeb_xscale"
+  },
+  "25.12.0/kirkwood/generic": {
+    "sha256": "af8db57c82792103f58ba7458d2891f661097c65a42896a7cd8dda6bbcde9c26",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_xscale"
+  },
+  "25.12.0/loongarch64/generic": {
+    "sha256": "f6031cc6ddc7a9917939c5b12290a0924f21d7de59ab76c339123d53bf16c2cf",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "loongarch64_generic"
+  },
+  "25.12.0/mediatek/filogic": {
+    "sha256": "7e45a85b4af8af53ff17ca610ad6a7df312568cb52b730f93a21a91899f33139",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "aarch64_cortex-a53"
+  },
+  "25.12.0/mediatek/mt7623": {
+    "sha256": "f0a5492693540863d48ca42bb83b281f43fe6dcf9900ff2fdf7469a02a453172",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a7_neon-vfpv4"
+  },
+  "25.12.0/mediatek/mt7629": {
+    "sha256": "48d717ae2aab5bbba3d890c982137451d52f8d19b057ad10b106cd774b6622ff",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a7"
+  },
+  "25.12.0/mpc85xx/p1010": {
+    "sha256": "ea46e445bf9e2673b7ee7d284c670fe86efb12ed41b21a22b309eca3686746ed",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "powerpc_8548"
+  },
+  "25.12.0/mvebu/cortexa9": {
+    "sha256": "6f03bf9a8673e461495f5c65b7b2310355e39d42970c22c32ca37d5367aec6d7",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a9_vfpv3-d16"
+  },
+  "25.12.0/octeon/generic": {
+    "sha256": "ae6cae68ee86ce4507263c3181d6183da6c272f120b7b9a35c3719fc9b66e95a",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "mips64_octeonplus"
+  },
+  "25.12.0/omap/generic": {
+    "sha256": "35b8c83011a077b9e4b88a4e261cc517a61df3bfeb7946054bb1d26bca09ba70",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "arm_cortex-a8_vfpv3"
+  },
+  "25.12.0/pistachio/generic": {
+    "sha256": "0acdbb09ef9713bdbcddf0fee58e8c17651686cbbbe6ffda16f924d9063b04e0",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "mipsel_24kc_24kf"
+  },
+  "25.12.0/qoriq/generic": {
+    "sha256": "b826cae3a5a962b66fab3e62491391abe8930535f3c7d701f1707d4df17fcdd1",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "powerpc64_e5500"
+  },
+  "25.12.0/ramips/mt7620": {
+    "sha256": "458c28913448ef0a9ba4354a3812ccc31f0022a89e1a7d53dee4f574c8011a1d",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "mipsel_24kc"
+  },
+  "25.12.0/x86/64": {
+    "sha256": "9f371906ce6d2f95418f69fac06df58bf9df0ffc4abed6206c30f1b547fcfc12",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "x86_64"
+  },
+  "25.12.0/x86/generic": {
+    "sha256": "34ad55f0577ddef4baabe0dda0bef751b69f4629f84f252302dde6fe98356cfc",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "i386_pentium4"
+  },
+  "25.12.0/x86/geode": {
+    "sha256": "b5a85ad42bce7201d40168ddae7743a5163261c0fbfb6c7fd8e54b3a8a3e6e09",
+    "packages_commit": "506c37591d7cd9b3cfd812e69e708349268f9865",
+    "http3": true,
+    "arch": "i386_pentium-mmx"
+  },
+  "25.12.7/mediatek/filogic": {
+    "sha256": "de190954b4beff475f1b1a4dcd076ad55612a66ab3db4e01abada876ef8348bb",
+    "packages_commit": "68f46d5b72031fee03fb43cce1ec09899c4e7dc2",
+    "http3": true,
+    "arch": "aarch64_cortex-a53"
+  },
+  "25.12.7/x86/64": {
+    "sha256": "361302a2b1b006e4391155ad604f14f394f6e2d7ce6e196a959c786158e5dde7",
+    "packages_commit": "68f46d5b72031fee03fb43cce1ec09899c4e7dc2",
+    "http3": true,
+    "arch": "x86_64"
+  }
+}
