@@ -1,5 +1,5 @@
 Package: curl-quic
-Version: 8.24.0-r1
+Version: 8.24.0-r2
 Depends: libc, ca-bundle
 Provides: curl
 License: MIT
@@ -7,9 +7,9 @@ Section: net
 URL: https://curl.se/
 Architecture: arm_fa526
 Installed-Size: 4546560
-Filename: ../../../feeds/24.10/arm_fa526/curl-quic_8.24.0-r1_arm_fa526.ipk
-Size: 2237325
-SHA256sum: 703f3a7d99b4c7ade06a1b5d8a450e640861566e6512e04ba4bf6555ecc76048
+Filename: ../../../feeds/24.10/arm_fa526/curl-quic_8.24.0-r2_arm_fa526.ipk
+Size: 2236823
+SHA256sum: b24826b292f664fa287383599ccd66e16b974716001d35ee13da56fdc1a40b6e
 Description:  cURL command line tool compiled with full HTTP/3 (QUIC) support
  using statically linked ngtcp2, nghttp3 and OpenSSL.
  Does not require the system TLS libraries.

@@ -34,7 +34,7 @@ opkg install curl-quic
 
 ## Feed files
 
-- [curl-quic_8.24.0-r1_armeb_xscale.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/armeb_xscale/curl-quic_8.24.0-r1_armeb_xscale.ipk)
+- [curl-quic_8.24.0-r2_armeb_xscale.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/armeb_xscale/curl-quic_8.24.0-r2_armeb_xscale.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/ixp4xx/generic/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/ixp4xx/generic/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.4/ixp4xx/generic/Packages.sig)

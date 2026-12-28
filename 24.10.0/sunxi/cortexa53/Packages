@@ -1,5 +1,5 @@
 Package: curl-quic
-Version: 8.24.0-r1
+Version: 8.24.0-r2
 Depends: libc, ca-bundle
 Provides: curl
 License: MIT
@@ -7,9 +7,9 @@ Section: net
 URL: https://curl.se/
 Architecture: aarch64_cortex-a53
 Installed-Size: 6461440
-Filename: ../../../feeds/24.10/aarch64_cortex-a53/curl-quic_8.24.0-r1_aarch64_cortex-a53.ipk
-Size: 3017765
-SHA256sum: c1329159b2aa60ec8ec8d316dcb877fb98ec42d33aad0af5eaf4d93f73f2aba2
+Filename: ../../../feeds/24.10/aarch64_cortex-a53/curl-quic_8.24.0-r2_aarch64_cortex-a53.ipk
+Size: 3017888
+SHA256sum: f56f5043ed23578763559b26034cf0ed6d1b88f3fb07d82994e73a3412bad7d6
 Description:  cURL command line tool compiled with full HTTP/3 (QUIC) support
  using statically linked ngtcp2, nghttp3 and OpenSSL.
  Does not require the system TLS libraries.

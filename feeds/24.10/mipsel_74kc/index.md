@@ -29,5 +29,5 @@ opkg install curl-quic
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mipsel_74kc/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mipsel_74kc/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mipsel_74kc/Packages.sig)
-- [curl-quic_8.24.0-r1_mipsel_74kc.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mipsel_74kc/curl-quic_8.24.0-r1_mipsel_74kc.ipk)
+- [curl-quic_8.24.0-r2_mipsel_74kc.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mipsel_74kc/curl-quic_8.24.0-r2_mipsel_74kc.ipk)
 

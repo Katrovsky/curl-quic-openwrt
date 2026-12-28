@@ -1,7 +1,7 @@
 {
   "series": {
     "24.10": {
-      "fingerprint": "e8050e53158950d85cc1bab75a150510dfb09afbf5becf5809f12648b5a2e9e0",
+      "fingerprint": "8a3be3348f41f8fd5d488471fe95e82a1ff388eea8a66439ef45c370f13a289f",
       "format": "ipk",
       "releases": [
         "24.10.8",
@@ -52,7 +52,7 @@
       }
     },
     "25.12": {
-      "fingerprint": "e8050e53158950d85cc1bab75a150510dfb09afbf5becf5809f12648b5a2e9e0",
+      "fingerprint": "8a3be3348f41f8fd5d488471fe95e82a1ff388eea8a66439ef45c370f13a289f",
       "format": "apk",
       "releases": [
         "25.12.7",

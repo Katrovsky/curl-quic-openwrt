@@ -34,6 +34,6 @@ apk add curl-quic
 
 ## Feed files
 
-- [curl-quic-8.24.0-r1.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_arm926ej-s/curl-quic-8.24.0-r1.apk)
+- [curl-quic-8.24.0-r2.apk](https://katrovsky.github.io/curl-quic-openwrt/feeds/25.12/arm_arm926ej-s/curl-quic-8.24.0-r2.apk)
 - [packages.adb](https://katrovsky.github.io/curl-quic-openwrt/25.12.7/at91/sam9x/packages.adb)
 

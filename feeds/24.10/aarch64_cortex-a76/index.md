@@ -29,5 +29,5 @@ opkg install curl-quic
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a76/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a76/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a76/Packages.sig)
-- [curl-quic_8.24.0-r1_aarch64_cortex-a76.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a76/curl-quic_8.24.0-r1_aarch64_cortex-a76.ipk)
+- [curl-quic_8.24.0-r2_aarch64_cortex-a76.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/aarch64_cortex-a76/curl-quic_8.24.0-r2_aarch64_cortex-a76.ipk)
 

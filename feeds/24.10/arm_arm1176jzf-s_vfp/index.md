@@ -29,5 +29,5 @@ opkg install curl-quic
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/Packages.sig)
-- [curl-quic_8.24.0-r1_arm_arm1176jzf-s_vfp.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/curl-quic_8.24.0-r1_arm_arm1176jzf-s_vfp.ipk)
+- [curl-quic_8.24.0-r2_arm_arm1176jzf-s_vfp.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm1176jzf-s_vfp/curl-quic_8.24.0-r2_arm_arm1176jzf-s_vfp.ipk)
 

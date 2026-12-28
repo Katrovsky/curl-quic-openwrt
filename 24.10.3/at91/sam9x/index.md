@@ -34,7 +34,7 @@ opkg install curl-quic
 
 ## Feed files
 
-- [curl-quic_8.24.0-r1_arm_arm926ej-s.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm926ej-s/curl-quic_8.24.0-r1_arm_arm926ej-s.ipk)
+- [curl-quic_8.24.0-r2_arm_arm926ej-s.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_arm926ej-s/curl-quic_8.24.0-r2_arm_arm926ej-s.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/at91/sam9x/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/at91/sam9x/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.3/at91/sam9x/Packages.sig)

@@ -29,5 +29,5 @@ opkg install curl-quic
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/Packages.sig)
-- [curl-quic_8.24.0-r1_mips_4kec.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/curl-quic_8.24.0-r1_mips_4kec.ipk)
+- [curl-quic_8.24.0-r2_mips_4kec.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/mips_4kec/curl-quic_8.24.0-r2_mips_4kec.ipk)
 

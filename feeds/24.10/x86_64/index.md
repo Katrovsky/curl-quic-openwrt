@@ -29,5 +29,5 @@ opkg install curl-quic
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/x86_64/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/x86_64/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/x86_64/Packages.sig)
-- [curl-quic_8.24.0-r1_x86_64.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/x86_64/curl-quic_8.24.0-r1_x86_64.ipk)
+- [curl-quic_8.24.0-r2_x86_64.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/x86_64/curl-quic_8.24.0-r2_x86_64.ipk)
 

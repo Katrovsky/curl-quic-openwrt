@@ -34,7 +34,7 @@ opkg install curl-quic
 
 ## Feed files
 
-- [curl-quic_8.24.0-r1_arm_cortex-a9_neon.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_cortex-a9_neon/curl-quic_8.24.0-r1_arm_cortex-a9_neon.ipk)
+- [curl-quic_8.24.0-r2_arm_cortex-a9_neon.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/arm_cortex-a9_neon/curl-quic_8.24.0-r2_arm_cortex-a9_neon.ipk)
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/24.10.0/zynq/generic/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/24.10.0/zynq/generic/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/24.10.0/zynq/generic/Packages.sig)

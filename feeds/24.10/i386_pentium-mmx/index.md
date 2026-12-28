@@ -29,5 +29,5 @@ opkg install curl-quic
 - [Packages](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/i386_pentium-mmx/Packages)
 - [Packages.gz](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/i386_pentium-mmx/Packages.gz)
 - [Packages.sig](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/i386_pentium-mmx/Packages.sig)
-- [curl-quic_8.24.0-r1_i386_pentium-mmx.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/i386_pentium-mmx/curl-quic_8.24.0-r1_i386_pentium-mmx.ipk)
+- [curl-quic_8.24.0-r2_i386_pentium-mmx.ipk](https://katrovsky.github.io/curl-quic-openwrt/feeds/24.10/i386_pentium-mmx/curl-quic_8.24.0-r2_i386_pentium-mmx.ipk)
 
